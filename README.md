@@ -1078,20 +1078,20 @@ python scripts/export_designs.py
 ## Languages
 
 <!-- languages:start -->
-Every language GitHub counts in this repo, exact, as of November 17, 2026 (5,464,429 bytes in all). GitHub's sidebar shows the top six and folds the rest into "Other"; this is the whole list, from the same count. Refreshed by `python scripts/languages.py`.
+Every language GitHub counts in this repo, exact, as of December 14, 2026 (5,898,919 bytes in all). GitHub's sidebar shows the top six and folds the rest into "Other"; this is the whole list, from the same count. Refreshed by `python scripts/languages.py`.
 
 | Language | Share | Bytes | What it is here |
 | --- | ---: | ---: | --- |
-| Markdown | 36.22% | 1,978,962 | Plans, guides, READMEs, the agenda and the changelog |
-| TypeScript | 34.94% | 1,909,000 | PeterShip and the website's APIs, libraries and tests (`site/src`) |
-| Astro | 8.92% | 487,279 | The website's pages and layouts |
-| JSON | 5.19% | 283,792 | Rate sheets, the 14-language strings, store facts, package files |
-| HTML | 4.61% | 251,959 | The mailbox intake packet, the design gallery, page previews |
-| SVG | 4.52% | 247,189 | Ad and sponsorship designs (the banner's machine-made traces are left out) |
-| Python | 2.70% | 147,723 | Build and release scripts, the mailbox register's builder, tests and tools |
-| CSS | 1.45% | 79,166 | The website's styles |
-| JavaScript | 0.75% | 41,046 | Marketplace connectors and the printer agent (`.mjs`) |
-| Visual Basic 6.0 | 0.59% | 32,166 | The mailbox register's LibreOffice Basic macros (GitHub's name for `.bas`) |
+| TypeScript | 37.52% | 2,213,387 | PeterShip and the website's APIs, libraries and tests (`site/src`) |
+| Markdown | 34.35% | 2,026,063 | Plans, guides, READMEs, the agenda and the changelog |
+| Astro | 9.48% | 559,283 | The website's pages and layouts |
+| JSON | 4.84% | 285,729 | Rate sheets, the 14-language strings, store facts, package files |
+| HTML | 4.27% | 251,959 | The mailbox intake packet, the design gallery, page previews |
+| SVG | 4.19% | 247,189 | Ad and sponsorship designs (the banner's machine-made traces are left out) |
+| Python | 2.50% | 147,723 | Build and release scripts, the mailbox register's builder, tests and tools |
+| CSS | 1.50% | 88,227 | The website's styles |
+| JavaScript | 0.70% | 41,046 | Marketplace connectors and the printer agent (`.mjs`) |
+| Visual Basic 6.0 | 0.55% | 32,166 | The mailbox register's LibreOffice Basic macros (GitHub's name for `.bas`) |
 | YAML | 0.08% | 4,563 | CI workflows |
 | PowerShell | 0.02% | 1,272 | Windows setup scripts |
 | CSV | 0.01% | 312 | Small data files |

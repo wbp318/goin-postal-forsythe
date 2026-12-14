@@ -2,6 +2,14 @@
 
 Every release of the Goin' Postal Forsythe repository, newest first, rebuilt from the GitHub releases by `python scripts/changelog.py`. Each release page carries the full notes and, from v1.63.0 on, a file-by-file changelog with links. The agenda's log in [AGENDA.md](AGENDA.md) tells the same story by date with the item numbers.
 
+## [v1.96.0] - 2026-12-14
+
+**William's work, the discount and the way forward**
+
+A plan for how William's work so far is counted, what the store pays from here, and what to do next about the tech LLC and the grants. It is for Peter and Rin to settle on a call with William: [`monetization/sweat-equity/`](https://github.com/wbp318/goin-postal-forsythe/blob/v1.96.0/monetization/sweat-equity/README.md) (agenda item 68).
+
+[release](https://github.com/wbp318/goin-postal-forsythe/releases/tag/v1.96.0) · [tree](https://github.com/wbp318/goin-postal-forsythe/tree/v1.96.0) · [compare](https://github.com/wbp318/goin-postal-forsythe/compare/v1.95.0...v1.96.0)
+
 ## [v1.95.0] - 2026-11-17
 
 **Peter's mailbox work (renew online, documents, mail log, billing, package rules)**
