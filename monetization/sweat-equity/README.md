@@ -50,6 +50,8 @@ Hours are estimates from the git history (William's 285 commits and Claude's 47,
 
 For scale, William built [votemarkbooth.com](https://votemarkbooth.com) for family, Mark Booth's election campaign, for **$400**, and Mark won. A one-site campaign build is the closest private comparison, and $470 bought the store a website, a shipping system, a mailbox register and 14 languages.
 
+See it yourself: **[votemarkbooth.com](https://votemarkbooth.com)**.
+
 ## 2. What the rest of the market charges
 
 | Alternative | What a store pays |

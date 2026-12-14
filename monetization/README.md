@@ -120,7 +120,7 @@ Written November 7, 2026 (agenda item 67), in [`it-llc/`](it-llc/README.md). The
 
 ## William's work, the discount and the way forward
 
-Written December 14, 2026 (agenda item 68), in [`sweat-equity/`](sweat-equity/README.md). About 94 hours of work from Oct 12 to Nov 19 is worth $3,760 at $40 an hour; $470 was billed and the other $3,290 is given and counted toward William's share of the tech LLC. Proposes the store's license at $1 a year, a $20-an-hour fallback after March 1, 2027, and the LLC and grants steps by date.
+Written December 14, 2026 (agenda item 68), in [`sweat-equity/`](sweat-equity/README.md). About 94 hours of work from Oct 12 to Nov 19 is worth $3,760 at $40 an hour; $470 was billed and the other $3,290 is given and counted toward William's share of the tech LLC. Proposes the store's license at $1 a year, a $20-an-hour fallback after March 1, 2027, and the LLC and grants steps by date. A reference to see: William built [votemarkbooth.com](https://votemarkbooth.com) for Mark Booth's election for $400, and Mark won.
 
 ## How the multi-store versions run on Cloudflare
 
